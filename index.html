@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify - your favourite music is here</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+    <ul>
+      <li class="brand"><img src="logo.png" alt="Spotify">Spotify</li>
+      <li>Home</li>
+      <li>About</li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="songList">
+      <h1>Best of Sonu Nigam Songs </h1>
+      <div class="songItemContainer">
+        <div class="songItem">
+          <img alt="1">
+          <span class="songName">Chori Kia Re Jiya</span>
+          <span class="songlistplay"><span class="timestamp">05:12<i id ="0" class="songItemPlay fa-solid fa-circle-play"></i></span></span>
+        </div>
+        <div class="songItem">
+          <img alt="1">
+          <span class="songName">Main Agar Kahoon </span>
+          <span class="songlistplay"><span class="timestamp">03:46<i id="1"  class="songItemPlay fa-solid fa-circle-play"></i></span></span>
+        </div>
+        <div class="songItem">
+          <img alt="1">
+          <span class="songName">Saanson Ne </span>
+          <span class="songlistplay"><span class="timestamp">07:07<i id="2"  class="songItemPlay fa-solid fa-circle-play"></i></span></span>
+        </div>
+        <div class="songItem">
+          <img alt="1">
+          <span class="songName">Suraj Hua Maddham</span>
+          <span class="songlistplay"><span class="timestamp">04:49<i id="3" class="songItemPlay fa-solid fa-circle-play"></i></span></span>
+        </div>
+        <div class="songItem">
+          <img alt="1">
+          <span class="songName">Tera Deewana</span>
+          <span class="songlistplay"><span class="timestamp">04:48<i id="4" class="songItemPlay fa-solid fa-circle-play"></i></span></span>
+        </div>
+      </div>
+    </div>
+    <div class="songBanner"></div>
+  </div>
+
+  <div class="bottom">
+    <input type="range" name="range" id="myProgressBar" min="0" value="0" max="100">
+    <div class="icons">
+      <!-- fontawesome icons -->
+      <i class="songItemPlay fa-solid fa-backward fa-3x" id="previous"></i>
+      <i class="songItemPlay  fa-solid fa-circle-play fa-3x" id="masterPlay"></i>
+      <i class="songItemPlay  fa-solid  fa-forward fa-3x" id="next"></i>
+    </div>
+    <div class="songInfo">
+      <img src="playing1.gif" width="43px" alt="" id="gif"> <span id="masterSongName">Chori Kia Re Jiya</span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  <script src="https://kit.fontawesome.com/98b1370d28.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
